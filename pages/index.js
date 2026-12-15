@@ -251,6 +251,78 @@ export default function Home() {
           <p>Click an example to see the live site.</p>
           <div className={styles.grid}>
             <a
+              href="https://orange-dev.com/"
+              className={styles.card}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div className={styles.imgWrapper}>
+                <Image
+                  className={`${styles.portfoloimg} tilt-right`}
+                  src="/images/orange-digital.webp"
+                  alt="orange-dev.com screenshot"
+                  width={482}
+                  height={400}
+                  priority
+                />
+              </div>
+              <h2 className={inter.className}>
+                Orange-Dev.com <span><VscArrowRight /></span>
+              </h2>
+              <p className={inter.className}>
+                Personal project exploring local marketing and AI services. Led design and development using AI-assisted design tools and Cursor with Grok for prompt-driven implementation. Built with Vite.
+              </p>
+            </a>
+
+            <a
+              href="https://getmoneyready.wf.com/"
+              className={styles.card}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div className={styles.imgWrapper}>
+                <Image
+                  className={`${styles.portfoloimg} tilt-left`}
+                  src="/images/wells-fargo.webp"
+                  alt="getmoneyready.wf.com screenshot"
+                  width={482}
+                  height={400}
+                  priority
+                />
+              </div>
+              <h2 className={inter.className}>
+                GetMoneyReady.wf.com <span><VscArrowRight /></span>
+              </h2>
+              <p className={inter.className}>
+                Built the Home, Guided Coaching, and Search pages for the Wells Fargo Get Money Ready microsite, delivering responsive, accessible, and performant user experiences.
+              </p>
+            </a>
+
+            <a
+              href="https://www.ryoncil.com/"
+              className={styles.card}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div className={styles.imgWrapper}>
+                <Image
+                  className={`${styles.portfoloimg} tilt-right`}
+                  src="/images/ryoncil.webp"
+                  alt="ryoncil.com screenshot"
+                  width={482}
+                  height={400}
+                  priority
+                />
+              </div>
+              <h2 className={inter.className}>
+                Ryoncil.com <span><VscArrowRight /></span>
+              </h2>
+              <p className={inter.className}>
+                Built the patient digital platform for RYONCIL<sup>&reg;</sup> , a groundbreaking FDA-approved cell therapy for children with acute GvHD. Independently translated the desktop design into a fully responsive mobile experience.
+              </p>
+            </a>
+
+            <a
               href="https://coinme.com/prices/"
               className={styles.card}
               target="_blank"

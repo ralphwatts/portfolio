@@ -96,6 +96,10 @@ a {
   text-decoration: none;
 }
 
+sup {
+  font-size: .65em;
+}
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
