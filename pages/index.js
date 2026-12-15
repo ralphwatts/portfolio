@@ -28,7 +28,7 @@ export default function Home() {
           <div>
             <h1>Portfolio</h1>
             <h2>Ralph Watts, Web Developer</h2>
-            <p>Full-stack Web Developer with deep expertise in React, Next.js, Vue.js and advanced WordPress builds. I specialize in translating complex marketing and regulatory requirements into fast, scalable, and pixel-perfect digital experiences.</p>
+            <p>Full-stack Web Developer with deep expertise in React, Next.js, Vue.js, and advanced WordPress development. I specialize in translating complex marketing and regulatory requirements into fast, scalable, and pixel-perfect digital experiences.</p>
           </div>
           <div className={styles.resumeTopLink}>
             {/*<a
@@ -113,6 +113,26 @@ export default function Home() {
                   </Popover.Content>
                 </Popover>
               </li>
+              <li>
+                <div>
+                  <VscActivateBreakpoints />
+                </div>
+                <span>AI Search Optimization (AEO)</span>
+                <Popover>
+                  <Popover.Trigger>
+                    <div>
+                      <BsInfoCircle />
+                    </div>
+                  </Popover.Trigger>
+                  <Popover.Content css={{
+                    background: '#111',
+                    padding: '4px 8px',
+                    color: '#fff'
+                  }}>
+                    <p>Generative search visibility, brand monitoring, citation analysis</p>
+                  </Popover.Content>
+                </Popover>
+              </li>
             </ul>
             <ul>
               <li>
@@ -161,7 +181,7 @@ export default function Home() {
                 <div>
                   <VscActivateBreakpoints />
                 </div>
-                Enterprise Email Development
+                AI-Powered Development & Engineering
                 <Popover>
                   <Popover.Trigger>
                     <div>
@@ -174,7 +194,28 @@ export default function Home() {
                     textAlign: 'center',
                     color: '#fff'
                   }}>
-                    <p>MJML, multi-ESP workflows, QA automation</p>
+                    <p>Claude Code, Cursor, prompt engineering, architecture, debugging, refactoring</p>
+                  </Popover.Content>
+                </Popover>
+              </li>
+              <li>
+                <div>
+                  <VscActivateBreakpoints />
+                </div>
+                Accessibility & Performance Engineering
+                <Popover>
+                  <Popover.Trigger>
+                    <div>
+                      <BsInfoCircle />
+                    </div>
+                  </Popover.Trigger>
+                  <Popover.Content css={{
+                    background: '#111',
+                    padding: '4px 8px',
+                    textAlign: 'center',
+                    color: '#fff'
+                  }}>
+                    <p>WCAG compliance, Core Web Vitals, performance auditing</p>
                   </Popover.Content>
                 </Popover>
               </li>
@@ -240,6 +281,27 @@ export default function Home() {
                     color: '#fff'
                   }}>
                     <p>Mapbox GL JS, Nomics API, Google APIs</p>
+                  </Popover.Content>
+                </Popover>
+              </li>
+              <li>
+                <div>
+                  <VscActivateBreakpoints />
+                </div>
+                Enterprise Email Development
+                <Popover>
+                  <Popover.Trigger>
+                    <div>
+                      <BsInfoCircle />
+                    </div>
+                  </Popover.Trigger>
+                  <Popover.Content css={{
+                    background: '#111',
+                    padding: '4px 8px',
+                    textAlign: 'center',
+                    color: '#fff'
+                  }}>
+                    <p>MJML, multi-ESP workflows, QA automation</p>
                   </Popover.Content>
                 </Popover>
               </li>
