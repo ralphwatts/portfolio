@@ -463,7 +463,7 @@ export default function Home() {
             >
               <div className={styles.imgWrapper}>
                 <Image
-                  className={styles.portfoloimg}
+                  className={`{styles.portfoloimg} tilt-right`}
                   src="/images/radicava-patient.webp"
                   alt="radicava.com screenshot"
                   width={482}
@@ -486,7 +486,7 @@ export default function Home() {
             >
               <div className={styles.imgWrapper}>
                 <Image
-                  className={styles.portfoloimg}
+                  className={`{styles.portfoloimg} tilt-left`}
                   src="/images/cortrophin.webp"
                   alt="cortrophin.com screenshot"
                   width={482}
@@ -509,7 +509,7 @@ export default function Home() {
             >
               <div className={styles.imgWrapper}>
                 <Image
-                  className={styles.portfoloimg}
+                  className={`{styles.portfoloimg} tilt-right`}
                   src="/images/speakparkinsons.webp"
                   alt="speakparkinsons.com screenshot"
                   width={482}
@@ -533,7 +533,7 @@ export default function Home() {
             >
               <div className={styles.imgWrapper}>
                 <Image
-                  className={`${styles.portfoloimg} img-lg`}
+                  className={`${styles.portfoloimg} img-lg tilt-right`}
                   src="/images/whitehawk.webp"
                   alt="whitehawktx.com screenshot"
                   width={300}
@@ -556,7 +556,7 @@ export default function Home() {
             >
               <div className={styles.imgWrapper}>
                 <Image
-                  className={styles.portfoloimg}
+                  className={`{styles.portfoloimg} tilt-left`}
                   src="/images/rheumagen.webp"
                   alt="rhuemagen.com screenshot"
                   width={400}
@@ -650,7 +650,7 @@ export default function Home() {
             >
               <div className={styles.imgWrapper}>
                 <Image
-                  className={styles.portfoloimg}
+                  className={`{styles.portfoloimg} tilt-left`}
                   src="/images/tlando.webp"
                   alt="TLando.com/hcp screenshot"
                   width={482}
@@ -698,7 +698,7 @@ export default function Home() {
             >
               <div className={styles.imgWrapper}>
                 <Image
-                  className={styles.portfoloimg}
+                  className={`{styles.portfoloimg} tilt-right`}
                   src="/images/vue-saas-bootstrap.webp"
                   alt="VueJS SaaS Marketing Template screenshot"
                   width={400}
@@ -722,7 +722,7 @@ export default function Home() {
             >
               <div className={styles.imgWrapper}>
                 <Image
-                  className={styles.portfoloimg}
+                  className={`{styles.portfoloimg} tilt-left`}
                   src="/images/next-temp.webp"
                   alt="NextJS Starter Template screenshot"
                   width={400}
