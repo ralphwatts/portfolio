@@ -48,7 +48,7 @@
   background:#CAD2C5;
 }
 .hero div:first-of-type {
-  flex-basis: 58%;
+  flex-basis: 60%;
 }
 .hero div:first-of-type p{
   font-size:18px;
